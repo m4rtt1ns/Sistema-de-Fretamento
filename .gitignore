@@ -1,0 +1,18 @@
+# Ambientes Virtuais (Essencial não subir!)
+venv/
+env/
+.env
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Configurações de Editores de Código (VS Code, etc)
+.vscode/
+.idea/
+*.swp
